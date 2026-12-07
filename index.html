@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الكائنات الحية: تركيبها وعملياتها — علوم أول إعدادي</title>
+<meta name="description" content="موقع تعليمي تفاعلي لمحور الكائنات الحية وتركيبها وعملياتها — العلوم، الصف الأول الإعدادي، الفصل الدراسي الأول: تصنيف الكائنات الحية، الخلية وأنواعها، الخلايا الجذعية، الميكروبات النافعة والضارة، واختبار بعدي بتغذية راجعة فورية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="34" height="34"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="21" r="6.5" fill="currentColor" opacity=".85"/><circle cx="30" cy="30" r="3" fill="currentColor"/><circle cx="30" cy="16" r="2.2" fill="currentColor"/><circle cx="16" cy="31" r="2.2" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>الكائنات الحية: تركيبها وعملياتها</strong>
+        <small>العلوم · الصف الأول الإعدادي · الفصل الدراسي الأول · المحور الثالث</small>
+      </span>
+    </div>
+    <div class="progress-block">
+      <div class="progress-top">
+        <span>تقدمك في المحور</span>
+        <span id="progressPct">0%</span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="نسبة تقدم الطالب في المحور">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <ol class="steps" id="steps" aria-label="شاشات المحور"></ol>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <!-- ============ الشاشة 1 ============ -->
+  <section class="screen active" id="s1" data-screen="1" data-title="مقدمة وأهداف المحور">
+    <div class="hero card">
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 260 260">
+        <circle cx="130" cy="130" r="118" fill="#ffffff" opacity="0.55"/>
+        <circle cx="130" cy="130" r="96" fill="#e3f4f1" stroke="#0d7d74" stroke-width="4" stroke-dasharray="9 7"/>
+        <circle cx="130" cy="130" r="64" fill="#c9ece5" stroke="#0d7d74" stroke-width="3"/>
+        <circle cx="130" cy="130" r="24" fill="#0d7d74" opacity="0.75"/>
+        <circle cx="66" cy="82" r="14" fill="#86c94a" opacity="0.9"/>
+        <circle cx="196" cy="96" r="11" fill="#f7b267" opacity="0.95"/>
+        <circle cx="188" cy="186" r="13" fill="#7c5cd6" opacity="0.7"/>
+        <circle cx="76" cy="180" r="10" fill="#63a9cc" opacity="0.85"/>
+      </svg>
+    </div>
+      <span class="eyebrow">المحور الثالث</span>
+      <h1>الكائنات الحية: تركيبها وعملياتها</h1>
+      <p class="lead">
+        رحلة تفاعلية داخل عالم الأحياء: كيف نصنّف الكائنات الحية؟ وما تركيب الخلية وأنواعها؟
+        وكيف تتحول الخلايا الجذعية إلى خلايا متخصصة؟ وما الميكروبات النافعة والضارة، وكيف نقي أنفسنا من ضررها؟
+      </p>
+      <div class="chips">
+        <span class="chip">العلوم</span>
+        <span class="chip">الصف الأول الإعدادي</span>
+        <span class="chip">الفصل الدراسي الأول</span>
+        <span class="chip">3 دروس · 6 شاشات</span>
+      </div>
+      <div class="hero-actions">
+        <button class="btn btn-primary" data-goto="2">ابدأ التعلم</button>
+        <button class="btn btn-ghost" data-goto="6">جرّب الاختبار البعدي</button>
+      </div>
+    </div>
+
+    <div class="card" id="objectives">
+      <h2>أهداف المحور</h2>
+      <p class="muted">في نهاية هذا المحور يكون الطالب قادرًا على أن:</p>
+      <ul class="obj-list">
+        <li><span class="num">1</span><span>يعرّف مفهوم تصنيف الكائنات الحية، ويذكر أهميته.</span></li>
+        <li><span class="num">2</span><span>يصنّف الكائنات الحية إلى أوليات النواة وحقيقيات النواة، وإلى كائنات وحيدة الخلية وعديدة الخلايا.</span></li>
+        <li><span class="num">3</span><span>يعرّف الخلية بأنها وحدة بناء الكائن الحي ووظيفته، ويذكر مكوناتها الأساسية.</span></li>
+        <li><span class="num">4</span><span>يميّز بين الخلية النباتية والخلية الحيوانية.</span></li>
+        <li><span class="num">5</span><span>يعرّف الخلايا الجذعية، ويستنتج أهميتها في تكوين الخلايا المتخصصة.</span></li>
+        <li><span class="num">6</span><span>يذكر الصفات العامة للكائنات الحية، ويفرّق بين ذاتية التغذية وغير ذاتية التغذية.</span></li>
+        <li><span class="num">7</span><span>يعرّف الميكروب ويذكر أنواعه، ويوضح دور الميكروبات النافعة.</span></li>
+        <li><span class="num">8</span><span>يعدّد بعض الأمراض التي تسببها الميكروبات الضارة وطرق الوقاية منها.</span></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>خريطة الرحلة</h2>
+      <p class="muted">اضغط على أي شاشة للانتقال إليها مباشرة.</p>
+      <ol class="journey">
+        <li><button class="journey-item" data-goto="1"><span class="j-num">1</span><span class="j-body"><strong>مقدمة وأهداف المحور</strong><small>ما الذي ستتعلمه في هذه الرحلة؟</small></span></button></li>
+        <li><button class="journey-item" data-goto="2"><span class="j-num">2</span><span class="j-body"><strong>تصنيف الكائنات الحية</strong><small>أسس التصنيف وأهميته، ونشاط تصنيف تفاعلي.</small></span></button></li>
+        <li><button class="journey-item" data-goto="3"><span class="j-num">3</span><span class="j-body"><strong>الخلية وأنواعها</strong><small>مكونات الخلية، ومقارنة بين الخلية النباتية والحيوانية، وأوليات النواة وحقيقيات النواة.</small></span></button></li>
+        <li><button class="journey-item" data-goto="4"><span class="j-num">4</span><span class="j-body"><strong>الخلايا الجذعية</strong><small>كيف تتحول خلية جذعية واحدة إلى خلايا متخصصة؟</small></span></button></li>
+        <li><button class="journey-item" data-goto="5"><span class="j-num">5</span><span class="j-body"><strong>الميكروبات النافعة والضارة</strong><small>أنواع الميكروبات، وفوائدها، وأضرارها، وطرق الوقاية.</small></span></button></li>
+        <li><button class="journey-item" data-goto="6"><span class="j-num">6</span><span class="j-body"><strong>الاختبار البعدي</strong><small>12 سؤالًا بتغذية راجعة فورية لكل سؤال، ونتيجة في النهاية.</small></span></button></li>
+      </ol>
+      <p class="note">تقدمك يُحفظ تلقائيًا على هذا الجهاز، ويمكنك الرجوع لأي شاشة من الشريط الأعلى في أي وقت.</p>
+    </div>
+  </section>
+
+  <!-- ============ الشاشة 2 ============ -->
+  <section class="screen" id="s2" data-screen="2" data-title="تصنيف الكائنات الحية">
+    <div class="screen-head">
+      <span class="step-chip">الشاشة 2</span>
+      <h2>تصنيف الكائنات الحية</h2>
+      <p class="lead">تنتشر على سطح الأرض ملايين الكائنات الحية المختلفة، ولدراستها نرتّبها في مجموعات حسب ما بينها من صفات مشتركة.</p>
+    </div>
+
+    <div class="card">
+      <h2>ما التصنيف؟ وما أهميته؟</h2>
+      <p class="def">
+        <strong>التصنيف</strong> هو ترتيب الكائنات الحية في مجموعات حسب أوجه التشابه والاختلاف بينها.
+      </p>
+      <div class="two-col">
+        <div class="mini-card">
+          <h3>لماذا نصنّف الكائنات الحية؟</h3>
+          <ul class="bullets">
+            <li>تسهيل دراسة الكائنات الحية.</li>
+            <li>التعرّف على الكائنات الحية بسرعة.</li>
+            <li>المقارنة بين الكائنات المختلفة.</li>
+          </ul>
+        </div>
+        <div class="mini-card">
+          <h3>على أي أساس نصنّف؟</h3>
+          <ul class="bullets">
+            <li><strong>عدد الخلايا:</strong> كائنات وحيدة الخلية وكائنات عديدة الخلايا.</li>
+            <li><strong>تركيب النواة:</strong> أوليات النواة وحقيقيات النواة.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>الصفات العامة للكائنات الحية</h2>
+      <p class="muted">كل الكائنات الحية تشترك في صفات ووظائف حيوية. اضغط على أي صفة لتقرأ شرحها ومثالًا عليها.</p>
+      <div class="trait-grid" id="traitGrid"></div>
+    </div>
+
+    <div class="card">
+      <h2>مخطط تفاعلي: كيف نصنّف الكائنات الحية؟</h2>
+      <p class="muted">اضغط على أي مربع في المخطط ليظهر لك تعريفه وأمثلة عليه.</p>
+      <div class="tree" id="tree"></div>
+      <div class="tree-info" id="treeInfo">
+        <p class="muted">اختر أحد المربعات في المخطط.</p>
+      </div>
+    </div>
+
+    <div class="card activity">
+      <div class="activity-head">
+        <h2>نشاط 1: صنّف الكائنات حسب عدد الخلايا</h2>
+        <button class="btn btn-tiny btn-ghost" id="sortReset">إعادة المحاولة</button>
+      </div>
+      <p class="muted">
+        اسحب البطاقة إلى الصندوق المناسب، أو اضغط على البطاقة ثم اضغط على الصندوق (مناسب للموبايل).
+      </p>
+      <div class="sort-pool" id="sortPool" aria-label="بطاقات الكائنات الحية"></div>
+      <div class="bins">
+        <div class="bin" id="binUni" data-bin="unicellular">
+          <h3>كائنات وحيدة الخلية</h3>
+          <p class="bin-hint">يتكون جسمها من خلية واحدة</p>
+          <div class="bin-drop"></div>
+        </div>
+        <div class="bin" id="binMulti" data-bin="multicellular">
+          <h3>كائنات عديدة الخلايا</h3>
+          <p class="bin-hint">يتكون جسمها من عديد من الخلايا</p>
+          <div class="bin-drop"></div>
+        </div>
+      </div>
+      <p class="status" id="sortStatus" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- ============ الشاشة 3 ============ -->
+  <section class="screen" id="s3" data-screen="3" data-title="الخلية وأنواعها">
+    <div class="screen-head">
+      <span class="step-chip">الشاشة 3</span>
+      <h2>الخلية وأنواعها</h2>
+      <p class="lead">الخلية هي وحدة بناء الكائن الحي ووظيفته. وتتكون أجسام الكائنات عديدة الخلايا من خلايا تنتظم في نسيج، ثم عضو، ثم جهاز، ثم كائن حي كامل.</p>
+    </div>
+
+    <div class="card">
+      <div class="levels">
+        <span>خلية</span><i aria-hidden="true">←</i><span>نسيج</span><i aria-hidden="true">←</i><span>عضو</span><i aria-hidden="true">←</i><span>جهاز</span><i aria-hidden="true">←</i><span>كائن حي</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>مخطط تفاعلي: مكونات الخلية</h2>
+      <p class="muted">اختر نوع الخلية، ثم اضغط على الأرقام داخل الرسم أو على أسماء المكونات لتقرأ وظيفة كل مكوّن.</p>
+      <div class="tabs" id="cellTabs" role="tablist">
+        <button class="tab active" data-cell="plant" role="tab" aria-selected="true">خلية نباتية</button>
+        <button class="tab" data-cell="animal" role="tab" aria-selected="false">خلية حيوانية</button>
+        <button class="tab" data-cell="bacteria" role="tab" aria-selected="false">خلية بكتيرية</button>
+      </div>
+      <div class="cell-stage" id="cellStage"></div>
+      <div class="cell-legend" id="cellLegend"></div>
+      <div class="cell-info" id="cellInfo">
+        <p class="muted">اضغط على أحد المكونات لعرض وظيفته.</p>
+      </div>
+    </div>
+
+    <div class="card activity">
+      <div class="activity-head">
+        <h2>نشاط 2: قارن بين الخلية النباتية والخلية الحيوانية</h2>
+        <span class="score-pill" id="cmpScore">0 / 0</span>
+      </div>
+      <p class="muted">لكل تركيب من التراكيب الآتية اختر: يوجد في الخلية النباتية فقط، أو في الحيوانية فقط، أو في الاثنين معًا.</p>
+      <div class="cmp-list" id="cmpRows"></div>
+      <button class="btn btn-tiny btn-ghost" id="cmpReset">إعادة المحاولة</button>
+    </div>
+
+    <div class="card">
+      <h2>أوليات النواة وحقيقيات النواة</h2>
+      <div class="two-col">
+        <div class="mini-card">
+          <div class="mini-svg" id="svgPro"></div>
+          <h3>أوليات النواة</h3>
+          <ul class="bullets">
+            <li>جميعها كائنات وحيدة الخلية.</li>
+            <li>بسيطة التركيب وصغيرة الحجم نسبيًا.</li>
+            <li>مادتها الوراثية في السيتوبلازم، غير محاطة بغشاء نووي.</li>
+            <li>مثال: البكتيريا.</li>
+          </ul>
+        </div>
+        <div class="mini-card">
+          <div class="mini-svg" id="svgEuk"></div>
+          <h3>حقيقيات النواة</h3>
+          <ul class="bullets">
+            <li>قد تكون وحيدة الخلية أو عديدة الخلايا.</li>
+            <li>أكثر تعقيدًا وكبيرة الحجم نسبيًا.</li>
+            <li>لها نواة حقيقية: مادتها الوراثية محاطة بغشاء نووي.</li>
+            <li>أمثلة: الأميبا والبراميسيوم (وحيدة الخلية)، والنباتات والحيوانات والفطريات (عديدة الخلايا).</li>
+          </ul>
+        </div>
+      </div>
+      <div class="quick-check" id="nucQuiz">
+        <h3>اختبر فهمك سريعًا</h3>
+        <p class="muted">هل هذا الكائن من أوليات النواة أم من حقيقيات النواة؟</p>
+        <div id="nucQuizBody"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ الشاشة 4 ============ -->
+  <section class="screen" id="s4" data-screen="4" data-title="الخلايا الجذعية وتحولها لخلايا متخصصة">
+    <div class="screen-head">
+      <span class="step-chip">الشاشة 4</span>
+      <h2>الخلايا الجذعية وتحوّلها إلى خلايا متخصصة</h2>
+      <p class="lead">كما يتحول طين الصلصال إلى أشكال كثيرة من الفخار، تتحول الخلية الجذعية إلى أنواع مختلفة من الخلايا المتخصصة.</p>
+    </div>
+
+    <div class="card">
+      <h2>ما الخلية الجذعية؟</h2>
+      <p class="def"><strong>الخلايا الجذعية</strong> خلايا غير متخصصة، لها القدرة على الانقسام والتحول (التمايز) إلى أنواع مختلفة من الخلايا المتخصصة التي تؤدي وظائف مختلفة في الجسم.</p>
+      <div class="activity-head">
+        <h2 class="h3">شاهد التحول خطوة بخطوة</h2>
+        <button class="btn btn-tiny btn-primary" id="stemGrow">ابدأ التخصص</button>
+      </div>
+      <div class="stem-stage" id="stemStage"></div>
+      <div class="cell-info" id="stemInfo">
+        <p class="muted">اضغط على أي خلية متخصصة بعد ظهورها لتعرف مكانها ووظيفتها.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>أمثلة للخلايا المتخصصة</h2>
+      <div class="spec-grid" id="specGrid"></div>
+    </div>
+
+    <div class="card">
+      <h2>لماذا الخلايا الجذعية مهمة؟</h2>
+      <div class="two-col three">
+        <div class="mini-card"><h3>تكوين الأنسجة والأعضاء</h3><p>يتكون الجنين ثم أعضاء الجسم من خلايا جذعية تتحول إلى أنسجة وأعضاء مختلفة.</p></div>
+        <div class="mini-card"><h3>تعويض الخلايا التالفة</h3><p>تساعد بعض خلايا الجسم على تجديد الخلايا التي تموت أو تتلف، مثل خلايا الجلد والدم.</p></div>
+        <div class="mini-card"><h3>أمل في العلاج</h3><p>يدرس العلماء دور الخلايا الجذعية في علاج بعض الأمراض، ومنها بنوك الخلايا الجذعية في العلاج الطبي في المستقبل.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ الشاشة 5 ============ -->
+  <section class="screen" id="s5" data-screen="5" data-title="الميكروبات النافعة والضارة والوقاية">
+    <div class="screen-head">
+      <span class="step-chip">الشاشة 5</span>
+      <h2>الميكروبات: النافعة والضارة والوقاية</h2>
+      <p class="lead">ليست كل الميكروبات ضارة؛ فبعضها لا غنى عنه في حياتنا، وبعضها يسبب الأمراض، ومعرفة طرق الوقاية تحمينا منها.</p>
+    </div>
+
+    <div class="card">
+      <h2>ما الميكروب؟</h2>
+      <p class="def"><strong>الميكروبات</strong> كائنات حية دقيقة لا تُرى معظمها بالعين المجردة، وتنتشر في كل مكان حولنا وداخل أجسامنا، وقد تكون نافعة أو ضارة.</p>
+      <p class="muted">اضغط على أي نوع لتعرف صفاته وأمثلته.</p>
+      <div class="micro-grid" id="microGrid"></div>
+      <div class="cell-info" id="microInfo"><p class="muted">اختر نوعًا من أنواع الميكروبات.</p></div>
+    </div>
+
+    <div class="card">
+      <h2>أولًا: الميكروبات النافعة</h2>
+      <div class="benefit-grid" id="benefitGrid"></div>
+    </div>
+
+    <div class="card">
+      <h2>ثانيًا: الميكروبات الضارة</h2>
+      <p class="muted">تدخل الميكروبات الضارة جسم الإنسان عن طريق التنفس، أو تناول غذاء وماء ملوثين، أو اختراق الجلد.</p>
+      <div class="harm-grid" id="harmGrid"></div>
+    </div>
+
+    <div class="card activity">
+      <div class="activity-head">
+        <h2>عادات الوقاية من الميكروبات الضارة</h2>
+        <span class="score-pill" id="preventScore">0 / 6</span>
+      </div>
+      <p class="muted">اضغط على كل عادة تلتزم بها، وشاهد عدد العادات التي التزمت بها.</p>
+      <div class="prevent-list" id="preventList"></div>
+      <p class="status" id="preventMsg" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- ============ الشاشة 6 ============ -->
+  <section class="screen" id="s6" data-screen="6" data-title="الاختبار البعدي">
+    <div class="screen-head">
+      <span class="step-chip">الشاشة 6</span>
+      <h2>الاختبار البعدي</h2>
+      <p class="lead">12 سؤالًا على المحور كله. اختر الإجابة، وستظهر لك التغذية الراجعة فورًا: هل الإجابة صحيحة؟ ولماذا؟</p>
+    </div>
+
+    <div class="card quiz-intro" id="quizIntro">
+      <div class="quiz-facts">
+        <div><strong>12</strong><span>سؤالًا</span></div>
+        <div><strong>فوري</strong><span>تصحيح لكل سؤال</span></div>
+        <div><strong>نهائي</strong><span>نتيجة في النهاية</span></div>
+      </div>
+      <p class="muted">لا يمكن تغيير الإجابة بعد اختيارها، فاقرأ السؤال جيدًا. يمكنك إعادة الاختبار بعد الانتهاء.</p>
+      <button class="btn btn-primary" id="quizStart">ابدأ الاختبار</button>
+    </div>
+
+    <div id="quizWrap" hidden>
+      <div class="quiz-topbar">
+        <span id="quizCount">0 / 12</span>
+        <div class="progress-track slim"><div class="progress-fill" id="quizFill"></div></div>
+        <span id="quizScore">0</span>
+      </div>
+      <div class="quiz-list" id="quizList"></div>
+      <div id="quizResult"></div>
+    </div>
+  </section>
+
+</main>
+
+<nav class="pager wrap" aria-label="التنقل بين الشاشات">
+  <button class="btn btn-ghost" id="prevBtn">السابق</button>
+  <span class="page-label" id="pageLabel">1 / 6</span>
+  <button class="btn btn-primary" id="nextBtn">التالي</button>
+</nav>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>مشروع تصميم تعليمي · العلوم — الصف الأول الإعدادي — الفصل الدراسي الأول · المحور الثالث: الكائنات الحية وتركيبها وعملياتها.</p>
+    <p class="tiny">موقع ثابت يعمل دون خادم أو قاعدة بيانات. تقدمك محفوظ على هذا الجهاز فقط.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
